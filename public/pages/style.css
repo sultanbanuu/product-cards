@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+.product__cards {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+
+  height: 50vh;
+}
+
+.product__card {
+  background-color: blueviolet;
+}
+
+.product__card:nth-child(3) {
+  align-self: flex-end;
+}
+
+/* .product__card:nth-child(3) {
+  order: 2;
+
+}
+
+.product__card:first-child {
+  order: 3;
+} */
